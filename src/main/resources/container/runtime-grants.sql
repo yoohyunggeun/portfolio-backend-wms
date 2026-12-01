@@ -51,3 +51,5 @@ GRANT UPDATE(deleted_at) ON wms_sandbox.resource_identity TO 'wms_runtime'@'%';
 GRANT UPDATE(response_json,response_status,etag) ON wms_sandbox.idempotency_record TO 'wms_runtime'@'%';
 GRANT UPDATE(role) ON wms_sandbox.membership TO 'wms_runtime'@'%';
 GRANT UPDATE(token_hash) ON wms_sandbox.app_session TO 'wms_runtime'@'%';
+
+GRANT SELECT,INSERT,UPDATE ON wms_sandbox.demo_bootstrap TO 'wms_demo'@'%';

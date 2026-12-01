@@ -7,10 +7,12 @@
 !src/main/java/dev/
 !src/main/resources/container/
 !src/main/resources/db/
+!src/main/resources/production/
 !src/main/java/dev/portfolio/
 !src/main/resources/db/migration/
 !src/main/java/dev/portfolio/wms/
 !Dockerfile
+!Dockerfile.production
 !pom.xml
 !docker/Healthcheck.java
 !src/main/java/dev/portfolio/wms/Api.java
@@ -18,10 +20,13 @@
 !src/main/java/dev/portfolio/wms/Bootstrap.java
 !src/main/java/dev/portfolio/wms/Boundary.java
 !src/main/java/dev/portfolio/wms/ContainerFixture.java
+!src/main/java/dev/portfolio/wms/DemoBootstrap.java
 !src/main/java/dev/portfolio/wms/DemoModel.java
 !src/main/java/dev/portfolio/wms/DemoService.java
 !src/main/java/dev/portfolio/wms/Guard.java
 !src/main/java/dev/portfolio/wms/Problem.java
+!src/main/java/dev/portfolio/wms/ProductionEpochTransition.java
+!src/main/java/dev/portfolio/wms/ProductionMigration.java
 !src/main/java/dev/portfolio/wms/RuntimeConfig.java
 !src/main/java/dev/portfolio/wms/WmsService.java
 !src/main/resources/application.properties
@@ -29,4 +34,6 @@
 !src/main/resources/db/migration/V001__wms_schema.sql
 !src/main/resources/db/migration/V002__archive_restore.sql
 !src/main/resources/db/migration/V003__visitor_demo.sql
+!src/main/resources/db/migration/V004__durable_demo_bootstrap.sql
+!src/main/resources/production/runtime-grants.sql
 !.dockerignore
