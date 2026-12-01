@@ -232,7 +232,7 @@ import org.springframework.stereotype.Service;import org.springframework.jdbc.co
   filterId(q,"warehouseId","j.warehouse_id",sql,args);filterId(q,"locationId","j.location_id",sql,args);filterId(q,"itemId","j.item_id",sql,args);filterId(q,"documentId","j.document_id",sql,args);cutoff(sql,args,p,"j.occurred_at","j.id");sql.append(" ORDER BY j.occurred_at DESC,j.id DESC LIMIT ?");args.add(p.limit+1);
   return paged(db.queryForList(sql.toString(),args.toArray()),p,"occurred_at",r->{Map<String,Object> m=new LinkedHashMap<>();for(String[] pair:new String[][]{{"id","id"},{"operationId","operation_id"},{"kind","kind"},{"quantity","quantity"},{"onHandDelta","on_hand_delta"},{"reservedDelta","reserved_delta"},{"warehouseId","warehouse_id"},{"warehouseCode","warehouse_code"},{"locationId","location_id"},{"locationCode","location_code"},{"itemId","item_id"},{"sku","sku"},{"itemName","item_name"},{"documentId","document_id"},{"documentType","document_type"},{"actorId","actor_id"},{"actorName","actor_name"},{"note","note"}})m.put(pair[0],r.get(pair[1]));m.put("documentDeleted",r.get("deleted_at")!=null);m.put("occurredAt",iso(r.get("occurred_at")));return m;});
  }
- boolean ready(){try{return Boolean.TRUE.equals(db.query("SELECT 1,(SELECT COUNT(*) FROM flyway_schema_history WHERE version IN('001','002','003') AND success=1),(SELECT COUNT(*) FROM flyway_schema_history WHERE version IS NOT NULL)",r->r.next()&&r.getInt(1)==1&&r.getInt(2)==3&&r.getInt(3)==3));}catch(Exception ex){return false;}}
+ boolean ready(){try{return SchemaReadiness.ready(db);}catch(Exception ex){return false;}}
 
  String restoreReason(Actor a,String type,Map<String,Object> r){
   if(r.get("archived_at")==null)return"not_archived";

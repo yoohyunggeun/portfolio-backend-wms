@@ -28,6 +28,7 @@
 !src/main/java/dev/portfolio/wms/ProductionEpochTransition.java
 !src/main/java/dev/portfolio/wms/ProductionMigration.java
 !src/main/java/dev/portfolio/wms/RuntimeConfig.java
+!src/main/java/dev/portfolio/wms/SchemaReadiness.java
 !src/main/java/dev/portfolio/wms/WmsService.java
 !src/main/resources/application.properties
 !src/main/resources/container/runtime-grants.sql
