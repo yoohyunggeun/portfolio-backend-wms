@@ -6,7 +6,7 @@
 419f0d049ff35d44873656d5fbabd9b528c598d7b19a30784f7926a0713c6b9b  src/main/java/dev/portfolio/wms/Api.java
 cccafcfcb5b729ec57b0542b3bd142e6f301e7386adc5b5413bb28f0acc09f50  src/main/java/dev/portfolio/wms/Application.java
 8789bf6c0a4dde6c9d3b041e06df5a43ffcd5d84e937ceea187cee7ae794dd17  src/main/java/dev/portfolio/wms/Bootstrap.java
-6e29060d844db01a87a1e5bd622b463db3ba721ad6af47e66e6282bca27f8917  src/main/java/dev/portfolio/wms/Boundary.java
+6897715455ec54bdc0e392885832582b194b69444ab197ac951c209dbec61e31  src/main/java/dev/portfolio/wms/Boundary.java
 3194a762ce843f32cbac436c96dbcc94864894148fb95ae875f711ca0567ba76  src/main/java/dev/portfolio/wms/ContainerFixture.java
 fd2281143e1869078a06e661d2342b4786a2e37e802abd002abd52e82624ed7a  src/main/java/dev/portfolio/wms/DemoBootstrap.java
 b5814387406bad30671ed703d0b5ec79f30b6c74c6583ca65d261470ce49002d  src/main/java/dev/portfolio/wms/DemoModel.java
